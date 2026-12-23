@@ -1,0 +1,1 @@
+local t = {} for i = 1, 10 do t[#t+1] = i * 2 end print(table.concat(t, ",")) print(string.format("%q", "x\n")) goto done ::done::

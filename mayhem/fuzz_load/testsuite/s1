@@ -1,0 +1,1 @@
+switch x do case 1: print(1) break default: print(2) end

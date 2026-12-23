@@ -1,0 +1,1 @@
+class A function __construct(x) self.x = x end function get() return self.x end end local a = new A(5) print(a:get())

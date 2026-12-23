@@ -1,0 +1,1 @@
+local function f(a, b) return a + b end print(f(b = 1, a = 2)) local s = $"v={1+1}" print(s)

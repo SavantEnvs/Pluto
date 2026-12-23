@@ -1,0 +1,1 @@
+local j = require"json" print(j.encode(j.decode("[1,{\"a\":null}]"))) print(require"bigint".new("99") * 2) print(("x"):rep(3))
